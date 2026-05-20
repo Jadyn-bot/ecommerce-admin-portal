@@ -43,9 +43,9 @@ export default function LandingPage() {
         backdropFilter: 'blur(4px)',
         padding: '1rem',
       }}>
-        <h2 style={{ fontSize: '2.5rem', marginBottom: '1rem' }}>Corteiz Admin Portal</h2>
-        <p style={{ fontSize: '1.2rem', marginBottom: '1.5rem' }}>Manage your products, update prices and track inventory.</p>
-        <div style={{ fontSize: '1.3rem', fontWeight: 'bold' }}>Staff Only</div>
+        <h2 style={{ fontSize: '2.5rem', marginBottom: '1rem' }}>Adidas Control Center</h2>
+        <p style={{ fontSize: '1.2rem', marginBottom: '1.5rem' }}>Oversee products, pricing, and stock management in one place.</p>
+        <div style={{ fontSize: '1.3rem', fontWeight: 'bold' }}>Internal Use Only</div>
       </div>
     </div>
   );
